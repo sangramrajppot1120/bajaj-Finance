@@ -1,12 +1,19 @@
 package com.example.dto;
 
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-
-@Data
-@AllArgsConstructor
-@NoArgsConstructor
 public class FinalSubmissionRequest {
-    private String finalQuery;
+
+    private String query;
+
+    // No-arg constructor
+    public FinalSubmissionRequest() {
+    }
+
+    // Constructor with query
+    public FinalSubmissionRequest(String query) {
+        this.query = query;
+    }
+
+    // Getter & Setter
+    public String getQuery() { return query; }
+    public void setQuery(String query) { this.query = query; }
 }
